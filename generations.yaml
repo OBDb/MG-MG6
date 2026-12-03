@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/MG6"
+
+generations:
+  - name: "First Generation"
+    start_year: 2009
+    end_year: 2016
+    description: "Compact hatchback and sedan with 1.8 L turbocharged gasoline and 1.9 L diesel engines."
+  - name: "Second Generation"
+    start_year: 2017
+    end_year: null
+    description: "Compact sedan with a 1.5 L turbocharged gasoline engine, later sold as the MG6 Pro, with a plug-in hybrid variant."
